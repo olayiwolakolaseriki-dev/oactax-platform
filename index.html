@@ -37,12 +37,18 @@
   <meta name="twitter:description" content="Strategic corporate tax, audit, and accounting services in Lagos, Nigeria. Founded by Olayiwola Kola-Seriki." />
   <meta name="twitter:image" content="https://oactax.com.ng/assets/images/author-portrait-1200.jpg" />
 
-  <!-- Critical Performance Preloads (Immediate LCP Acceleration) -->
-  <link rel="preload" as="image" href="/assets/images/hero-lekki-ikoyi-bridge.webp" type="image/webp" fetchpriority="high" />
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/newsreader-600.woff2" crossorigin />
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-400.woff2" crossorigin />
-  
-  <link rel="stylesheet" href="/assets/css/styles.css?v=4" />
+  <!-- Critical Performance Preloads & Early Resource Hints -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/newsreader-600.woff2" crossorigin fetchpriority="high" />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-400.woff2" crossorigin fetchpriority="high" />
+  <link rel="preload" as="image" href="/assets/images/hero-lekki-ikoyi-bridge.webp" imagesrcset="/assets/images/hero-lekki-ikoyi-bridge-mobile.webp 640w, /assets/images/hero-lekki-ikoyi-bridge.webp 1200w" imagesizes="(max-width: 960px) 100vw, 580px" type="image/webp" fetchpriority="high" />
+
+  <!-- Critical Above-the-Fold CSS (Instant FCP & LCP with Zero Render Blocking) -->
+  <style>@font-face{font-family:'Newsreader';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/newsreader-600.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-400.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-600.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-700.woff2') format('woff2')}:root{--bg-dark:#07090e;--bg-navy:#0b111e;--bg-surface:#101828;--bg-elevated:#162035;--bg-card:rgba(16,24,40,0.75);--bg-card-hover:rgba(22,32,53,0.9);--gold-primary:#C9A461;--gold-light:#DFC085;--gold-dark:#9E7D3B;--gold-gradient:linear-gradient(135deg,#ECC880 0%,#C9A461 50%,#9E7D3B 100%);--gold-glow:rgba(201,164,97,0.25);--emerald-accent:#10B981;--emerald-glow:rgba(16,185,129,0.2);--border-subtle:rgba(255,255,255,0.08);--border-gold:rgba(201,164,97,0.3);--border-glass:rgba(255,255,255,0.12);--text-primary:#F8FAFC;--text-secondary:#94A3B8;--text-muted:#64748B;--font-serif:'Newsreader',Georgia,serif;--font-sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;--container-max:1220px;--container-narrow:860px}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{font-size:16px;scroll-behavior:smooth;background-color:var(--bg-dark);color:var(--text-primary);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}body{overflow-x:hidden;background:radial-gradient(circle at 15% 15%,rgba(201,164,97,0.08) 0%,transparent 40%),radial-gradient(circle at 85% 65%,rgba(16,185,129,0.05) 0%,transparent 45%),var(--bg-dark)}a{color:inherit;text-decoration:none;transition:color 0.2s ease}img,svg{display:block;max-width:100%}.container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 1.5rem}h1,h2,h3,h4{font-family:var(--font-serif);font-weight:600;line-height:1.2;color:var(--text-primary);letter-spacing:-0.015em}.gold-gradient-text{background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.65rem;font-family:var(--font-sans);font-weight:600;font-size:0.92rem;padding:0.85rem 1.75rem;border-radius:8px;cursor:pointer;transition:all 0.3s cubic-bezier(0.16,1,0.3,1);border:1px solid transparent;position:relative;overflow:hidden}.btn-gold{background:var(--gold-gradient);color:#0B0E14;box-shadow:0 8px 24px -4px rgba(201,164,97,0.35),inset 0 1px 0 rgba(255,255,255,0.4)}.btn-secondary{background:rgba(255,255,255,0.05);color:var(--text-primary);border:1px solid var(--border-subtle);backdrop-filter:blur(8px)}.site-header{position:sticky;top:0;z-index:100;background:rgba(7,9,14,0.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border-subtle)}.nav-wrapper{display:flex;justify-content:space-between;align-items:center;padding:1.15rem 1.5rem}.brand-block{display:flex;align-items:center;gap:0.9rem}.brand-logo-svg{width:44px;height:44px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,0.4),0 0 10px rgba(232,160,32,0.25);flex-shrink:0}.brand-info{display:flex;flex-direction:column}.brand-title{font-family:var(--font-sans);font-weight:700;font-size:1.15rem;letter-spacing:-0.01em;color:var(--text-primary);line-height:1.2}.brand-rc{font-size:0.72rem;font-weight:600;color:var(--gold-primary);letter-spacing:0.08em;text-transform:uppercase}.nav-menu{display:none;align-items:center;gap:2rem}@media(min-width:900px){.nav-menu{display:flex}}.nav-link{font-size:0.88rem;font-weight:500;color:var(--text-secondary);position:relative;transition:color 0.2s ease}.nav-link:hover{color:var(--gold-light)}.nav-actions{display:flex;align-items:center;gap:1rem}.mobile-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;background:rgba(255,255,255,0.05);border:1px solid var(--border-subtle);border-radius:8px;color:var(--text-primary);cursor:pointer}@media(min-width:900px){.mobile-toggle{display:none}}.mobile-drawer{position:fixed;top:73px;left:0;right:0;background:rgba(11,17,30,0.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--border-subtle);padding:1.5rem;display:none;flex-direction:column;gap:1.25rem;z-index:99}.mobile-drawer.active{display:flex}.hero-section{padding:4.5rem 0 4rem;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}@media(min-width:960px){.hero-grid{grid-template-columns:1.05fr 0.95fr;gap:3rem}}.hero-h1{font-size:clamp(2.3rem,4.8vw,3.8rem);line-height:1.12;margin-bottom:1.35rem}.hero-desc{font-size:1.1rem;color:var(--text-secondary);line-height:1.7;margin-bottom:2.25rem;max-width:620px}.hero-cta-group{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem}.metrics-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;padding-top:1.75rem;border-top:1px solid var(--border-subtle)}.metric-item{display:flex;flex-direction:column}.metric-val{font-family:var(--font-sans);font-weight:800;font-size:1.85rem;color:var(--text-primary);line-height:1;margin-bottom:0.35rem}.metric-lbl{font-size:0.78rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em}.hero-pictorial-container{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 25px 60px -15px rgba(0,0,0,0.8),0 0 35px rgba(201,164,97,0.18);border:1.5px solid var(--border-gold);background:#0a0f1b;aspect-ratio:16/9}.hero-pictorial-img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;object-position:center center;display:block}.watermark-backdrop{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%) rotate(-4deg);font-family:var(--font-sans);font-size:clamp(3rem,9vw,8rem);font-weight:900;letter-spacing:0.16em;color:rgba(255,255,255,0.022);white-space:nowrap;pointer-events:none;z-index:0;user-select:none;contain:paint}</style>
+
+  <!-- Asynchronous Non-Blocking Production Stylesheet -->
+  <link rel="preload" href="/assets/css/styles.min.css?v=5" as="style" />
+  <link rel="stylesheet" href="/assets/css/styles.min.css?v=5" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="/assets/css/styles.min.css?v=5" /></noscript>
 
   <!-- Schema.org Knowledge Graph Entity: AccountingService & Founder -->
   <script type="application/ld+json">
@@ -205,8 +211,8 @@
           <!-- Right Column: Pictorial Corporate Design (Clean & Unobstructed) -->
           <div class="hero-pictorial-container">
             <picture>
-              <source srcset="/assets/images/hero-lekki-ikoyi-bridge.webp" type="image/webp" />
-              <img src="/assets/images/hero-lekki-ikoyi-bridge.jpg" alt="OAC Tax &amp; Accounting Partner reviewing corporate tax architectures and financial ledgers in executive office overlooking the Lekki-Ikoyi Link Bridge in Lagos, Nigeria" class="hero-pictorial-img" width="1200" height="669" fetchpriority="high" loading="eager" decoding="async" />
+              <source type="image/webp" srcset="/assets/images/hero-lekki-ikoyi-bridge-mobile.webp 640w, /assets/images/hero-lekki-ikoyi-bridge.webp 1200w" sizes="(max-width: 960px) 100vw, 580px" />
+              <img src="/assets/images/hero-lekki-ikoyi-bridge.webp" srcset="/assets/images/hero-lekki-ikoyi-bridge-mobile.webp 640w, /assets/images/hero-lekki-ikoyi-bridge.webp 1200w" sizes="(max-width: 960px) 100vw, 580px" alt="OAC Tax &amp; Accounting Partner reviewing corporate tax architectures and financial ledgers in executive office overlooking the Lekki-Ikoyi Link Bridge in Lagos, Nigeria" class="hero-pictorial-img" width="1200" height="669" fetchpriority="high" loading="eager" decoding="async" />
             </picture>
           </div>
 
@@ -226,7 +232,7 @@
         <div class="marquee-track marquee-rtl">
           <!-- Item 1: Sweet Nutrition -->
           <div class="client-badge-3d">
-            <img src="/assets/images/client-sweet-nutrition.png" alt="Sweet Nutrition Ltd" class="client-badge-logo" loading="lazy" decoding="async" />
+            <img src="/assets/images/client-sweet-nutrition.webp" alt="Sweet Nutrition Ltd" class="client-badge-logo" loading="lazy" decoding="async" />
             <div class="client-badge-meta">
               <span class="client-badge-name">Sweet Nutrition Ltd</span>
               <span class="client-badge-sector">Manufacturing &middot; FMCG</span>
@@ -235,7 +241,7 @@
 
           <!-- Item 2: Vitafoam -->
           <div class="client-badge-3d">
-            <img src="/assets/images/client-vitafoam.png" alt="Vitafoam Nigeria Plc" class="client-badge-logo" loading="lazy" decoding="async" />
+            <img src="/assets/images/client-vitafoam.webp" alt="Vitafoam Nigeria Plc" class="client-badge-logo" loading="lazy" decoding="async" />
             <div class="client-badge-meta">
               <span class="client-badge-name">Vitafoam Nigeria Plc</span>
               <span class="client-badge-sector">Industrial Manufacturing</span>
@@ -253,7 +259,7 @@
 
           <!-- Item 4: Plateau State -->
           <div class="client-badge-3d">
-            <img src="/assets/images/client-plateau-state.svg" alt="Plateau State Government" class="client-badge-logo" style="height: 36px;" loading="lazy" decoding="async" />
+            <img src="/assets/images/client-plateau-state.webp" alt="Plateau State Government" class="client-badge-logo" style="height: 36px;" loading="lazy" decoding="async" />
             <div class="client-badge-meta">
               <span class="client-badge-name">Plateau State Gov</span>
               <span class="client-badge-sector">Public Sector &middot; Fiscal Advisory</span>
@@ -284,14 +290,14 @@
 
           <!-- Duplicate Set for Seamless Infinite Loop -->
           <div class="client-badge-3d">
-            <img src="/assets/images/client-sweet-nutrition.png" alt="Sweet Nutrition Ltd" class="client-badge-logo" loading="lazy" decoding="async" />
+            <img src="/assets/images/client-sweet-nutrition.webp" alt="Sweet Nutrition Ltd" class="client-badge-logo" loading="lazy" decoding="async" />
             <div class="client-badge-meta">
               <span class="client-badge-name">Sweet Nutrition Ltd</span>
               <span class="client-badge-sector">Manufacturing &middot; FMCG</span>
             </div>
           </div>
           <div class="client-badge-3d">
-            <img src="/assets/images/client-vitafoam.png" alt="Vitafoam Nigeria Plc" class="client-badge-logo" loading="lazy" decoding="async" />
+            <img src="/assets/images/client-vitafoam.webp" alt="Vitafoam Nigeria Plc" class="client-badge-logo" loading="lazy" decoding="async" />
             <div class="client-badge-meta">
               <span class="client-badge-name">Vitafoam Nigeria Plc</span>
               <span class="client-badge-sector">Industrial Manufacturing</span>
@@ -305,7 +311,7 @@
             </div>
           </div>
           <div class="client-badge-3d">
-            <img src="/assets/images/client-plateau-state.svg" alt="Plateau State Government" class="client-badge-logo" style="height: 36px;" loading="lazy" decoding="async" />
+            <img src="/assets/images/client-plateau-state.webp" alt="Plateau State Government" class="client-badge-logo" style="height: 36px;" loading="lazy" decoding="async" />
             <div class="client-badge-meta">
               <span class="client-badge-name">Plateau State Gov</span>
               <span class="client-badge-sector">Public Sector &middot; Fiscal Advisory</span>
@@ -781,7 +787,7 @@
             <div>
               <div class="partner-card-top">
                 <div class="partner-photo-frame">
-                  <img src="/assets/images/partner-layi-original.jpg" alt="Olayiwola 'Layi' Kola-Seriki - Founding Partner &amp; Lead Finance Expert" loading="lazy" decoding="async" width="80" height="80" />
+                  <img src="/assets/images/partner-layi-original.webp" alt="Olayiwola 'Layi' Kola-Seriki - Founding Partner &amp; Lead Finance Expert" loading="lazy" decoding="async" width="80" height="80" />
                 </div>
                 <div class="partner-title-block">
                   <span class="partner-role-tag">Founding Partner &middot; Lead Finance Expert</span>
@@ -816,7 +822,7 @@
             <div>
               <div class="partner-card-top">
                 <div class="partner-photo-frame">
-                  <img src="/assets/images/partner-nafiu-owoyemi.jpg" alt="Owoyemi Nafiu Dayo - Partner &amp; Finance Expert" loading="lazy" decoding="async" width="80" height="80" />
+                  <img src="/assets/images/partner-nafiu-owoyemi.webp" alt="Owoyemi Nafiu Dayo - Partner &amp; Finance Expert" loading="lazy" decoding="async" width="80" height="80" />
                 </div>
                 <div class="partner-title-block">
                   <span class="partner-role-tag">Partner &middot; Finance Expert</span>
