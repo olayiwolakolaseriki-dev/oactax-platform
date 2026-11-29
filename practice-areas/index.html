@@ -35,10 +35,21 @@
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#0C2340" />
 
+  <!-- Anti-Flicker Theme Initialization (Default: Executive Dark Mode) -->
+  <script>
+    (function() {
+      try {
+        var s = localStorage.getItem('oac-theme');
+        var t = (s === 'light' || s === 'dark') ? s : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
   <!-- Critical Performance Preloads -->
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/newsreader-600.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-400.woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/css/styles.min.css?v=5" />
+  <link rel="stylesheet" href="/assets/css/styles.min.css?v=6" />
 
   <!-- Schema.org Knowledge Graph Entity: Service & Breadcrumb -->
   <script type="application/ld+json">
@@ -140,6 +151,24 @@
 
       <!-- Right Action CTA -->
       <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch between dark and bright mode" title="Switch between dark and bright mode">
+          <svg class="sun-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="label-bright">Bright</span>
+          <span class="label-dark">Dark</span>
+        </button>
         <button class="btn btn-gold" data-open-consultation style="padding: 0.65rem 1.35rem; font-size: 0.86rem;">
           Schedule Consultation
         </button>
@@ -232,7 +261,7 @@
           </div>
 
           <!-- Side Metric Card -->
-          <div class="service-card-3d" style="background: #090e18; border: 1.5px solid var(--border-gold); padding: 2rem;">
+          <div class="service-card-3d" style="background: var(--bg-surface); border: 1.5px solid var(--border-gold); padding: 2rem;">
             <div class="card-watermark" aria-hidden="true">CIT &middot; VAT</div>
             <h3 style="font-size: 1.25rem; color: var(--gold-light); margin-bottom: 1rem;">Core Practice Deliverables</h3>
             <div style="display: flex; flex-direction: column; gap: 1.25rem; font-size: 0.92rem; color: var(--text-secondary);">
@@ -255,7 +284,7 @@
     </section>
 
     <!-- Practice Area 2: Statutory Audit & Active FIRS/LIRS Defense -->
-    <section class="practice-detail-block" id="audit-defense" style="background: #060910;">
+    <section class="practice-detail-block" id="audit-defense" style="background: var(--bg-alt);">
       <div class="container">
         <div class="practice-detail-grid">
           <div>
@@ -297,7 +326,7 @@
           </div>
 
           <!-- Side Metric Card -->
-          <div class="service-card-3d" style="background: #0a0f1b; border: 1.5px solid var(--border-gold); padding: 2rem;">
+          <div class="service-card-3d" style="background: var(--bg-surface); border: 1.5px solid var(--border-gold); padding: 2rem;">
             <div class="card-watermark" aria-hidden="true">DEFENSE</div>
             <h3 style="font-size: 1.25rem; color: var(--gold-light); margin-bottom: 1rem;">Track Record of Resolution</h3>
             <div style="display: flex; flex-direction: column; gap: 1.25rem; font-size: 0.92rem; color: var(--text-secondary);">
@@ -360,7 +389,7 @@
           </div>
 
           <!-- Showcase Box -->
-          <div class="service-card-3d" style="background: #090e18; border: 1.5px solid var(--border-gold); padding: 2rem;">
+          <div class="service-card-3d" style="background: var(--bg-surface); border: 1.5px solid var(--border-gold); padding: 2rem;">
             <div class="card-watermark" aria-hidden="true">CFO</div>
             <h3 style="font-size: 1.25rem; color: var(--gold-light); margin-bottom: 1rem;">Fiduciary Governance Pillars</h3>
             <div style="display: flex; flex-direction: column; gap: 1.25rem; font-size: 0.92rem; color: var(--text-secondary);">
@@ -383,7 +412,7 @@
     </section>
 
     <!-- Practice Area 4: Corporate Restructuring & M&A -->
-    <section class="practice-detail-block" id="restructuring" style="background: #060910;">
+    <section class="practice-detail-block" id="restructuring" style="background: var(--bg-alt);">
       <div class="container">
         <div class="practice-detail-grid">
           <div>
@@ -421,7 +450,7 @@
           </div>
 
           <!-- Showcase Box -->
-          <div class="service-card-3d" style="background: #0a0f1b; border: 1.5px solid var(--border-gold); padding: 2rem;">
+          <div class="service-card-3d" style="background: var(--bg-surface); border: 1.5px solid var(--border-gold); padding: 2rem;">
             <div class="card-watermark" aria-hidden="true">M&amp;A</div>
             <h3 style="font-size: 1.25rem; color: var(--gold-light); margin-bottom: 1rem;">Transaction Risk Management</h3>
             <p style="font-size: 0.92rem; line-height: 1.65; color: var(--text-secondary); margin-bottom: 1rem;">
@@ -483,7 +512,7 @@
     </section>
 
     <!-- Consultation CTA -->
-    <section class="section-padding" style="background: #080c14; border-top: 1px solid var(--border-subtle); text-align: center;">
+    <section class="section-padding" style="background: var(--bg-alt); border-top: 1px solid var(--border-subtle); text-align: center;">
       <div class="container-narrow">
         <h2 style="font-size: 2.2rem; margin-bottom: 1rem;">Require Practice Consultation?</h2>
         <p style="font-size: 1.05rem; color: var(--text-secondary); max-width: 580px; margin: 0 auto 2rem;">
@@ -597,6 +626,6 @@
     </div>
   </div>
 
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/main.js?v=6" defer></script>
 </body>
 </html>

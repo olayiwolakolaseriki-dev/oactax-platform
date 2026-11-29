@@ -21,6 +21,17 @@
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#0C2340" />
 
+  <!-- Anti-Flicker Theme Initialization (Default: Executive Dark Mode) -->
+  <script>
+    (function() {
+      try {
+        var s = localStorage.getItem('oac-theme');
+        var t = (s === 'light' || s === 'dark') ? s : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
   <!-- Open Graph / LinkedIn / Facebook -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://oactax.com.ng/" />
@@ -43,12 +54,12 @@
   <link rel="preload" as="image" href="/assets/images/hero-lekki-ikoyi-bridge.webp" imagesrcset="/assets/images/hero-lekki-ikoyi-bridge-mobile.webp 640w, /assets/images/hero-lekki-ikoyi-bridge.webp 1200w" imagesizes="(max-width: 960px) 100vw, 580px" type="image/webp" fetchpriority="high" />
 
   <!-- Critical Above-the-Fold CSS (Instant FCP & LCP with Zero Render Blocking) -->
-  <style>@font-face{font-family:'Newsreader';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/newsreader-600.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-400.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-600.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-700.woff2') format('woff2')}:root{--bg-dark:#07090e;--bg-navy:#0b111e;--bg-surface:#101828;--bg-elevated:#162035;--bg-card:rgba(16,24,40,0.75);--bg-card-hover:rgba(22,32,53,0.9);--gold-primary:#C9A461;--gold-light:#DFC085;--gold-dark:#9E7D3B;--gold-gradient:linear-gradient(135deg,#ECC880 0%,#C9A461 50%,#9E7D3B 100%);--gold-glow:rgba(201,164,97,0.25);--emerald-accent:#10B981;--emerald-glow:rgba(16,185,129,0.2);--border-subtle:rgba(255,255,255,0.08);--border-gold:rgba(201,164,97,0.3);--border-glass:rgba(255,255,255,0.12);--text-primary:#F8FAFC;--text-secondary:#94A3B8;--text-muted:#64748B;--font-serif:'Newsreader',Georgia,serif;--font-sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;--container-max:1220px;--container-narrow:860px}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{font-size:16px;scroll-behavior:smooth;background-color:var(--bg-dark);color:var(--text-primary);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}body{overflow-x:hidden;background:radial-gradient(circle at 15% 15%,rgba(201,164,97,0.08) 0%,transparent 40%),radial-gradient(circle at 85% 65%,rgba(16,185,129,0.05) 0%,transparent 45%),var(--bg-dark)}a{color:inherit;text-decoration:none;transition:color 0.2s ease}img,svg{display:block;max-width:100%}.container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 1.5rem}h1,h2,h3,h4{font-family:var(--font-serif);font-weight:600;line-height:1.2;color:var(--text-primary);letter-spacing:-0.015em}.gold-gradient-text{background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.65rem;font-family:var(--font-sans);font-weight:600;font-size:0.92rem;padding:0.85rem 1.75rem;border-radius:8px;cursor:pointer;transition:all 0.3s cubic-bezier(0.16,1,0.3,1);border:1px solid transparent;position:relative;overflow:hidden}.btn-gold{background:var(--gold-gradient);color:#0B0E14;box-shadow:0 8px 24px -4px rgba(201,164,97,0.35),inset 0 1px 0 rgba(255,255,255,0.4)}.btn-secondary{background:rgba(255,255,255,0.05);color:var(--text-primary);border:1px solid var(--border-subtle);backdrop-filter:blur(8px)}.site-header{position:sticky;top:0;z-index:100;background:rgba(7,9,14,0.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border-subtle)}.nav-wrapper{display:flex;justify-content:space-between;align-items:center;padding:1.15rem 1.5rem}.brand-block{display:flex;align-items:center;gap:0.9rem}.brand-logo-svg{width:44px;height:44px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,0.4),0 0 10px rgba(232,160,32,0.25);flex-shrink:0}.brand-info{display:flex;flex-direction:column}.brand-title{font-family:var(--font-sans);font-weight:700;font-size:1.15rem;letter-spacing:-0.01em;color:var(--text-primary);line-height:1.2}.brand-rc{font-size:0.72rem;font-weight:600;color:var(--gold-primary);letter-spacing:0.08em;text-transform:uppercase}.nav-menu{display:none;align-items:center;gap:2rem}@media(min-width:900px){.nav-menu{display:flex}}.nav-link{font-size:0.88rem;font-weight:500;color:var(--text-secondary);position:relative;transition:color 0.2s ease}.nav-link:hover{color:var(--gold-light)}.nav-actions{display:flex;align-items:center;gap:1rem}.mobile-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;background:rgba(255,255,255,0.05);border:1px solid var(--border-subtle);border-radius:8px;color:var(--text-primary);cursor:pointer}@media(min-width:900px){.mobile-toggle{display:none}}.mobile-drawer{position:fixed;top:73px;left:0;right:0;background:rgba(11,17,30,0.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--border-subtle);padding:1.5rem;display:none;flex-direction:column;gap:1.25rem;z-index:99}.mobile-drawer.active{display:flex}.hero-section{padding:4.5rem 0 4rem;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}@media(min-width:960px){.hero-grid{grid-template-columns:1.05fr 0.95fr;gap:3rem}}.hero-h1{font-size:clamp(2.3rem,4.8vw,3.8rem);line-height:1.12;margin-bottom:1.35rem}.hero-desc{font-size:1.1rem;color:var(--text-secondary);line-height:1.7;margin-bottom:2.25rem;max-width:620px}.hero-cta-group{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem}.metrics-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;padding-top:1.75rem;border-top:1px solid var(--border-subtle)}.metric-item{display:flex;flex-direction:column}.metric-val{font-family:var(--font-sans);font-weight:800;font-size:1.85rem;color:var(--text-primary);line-height:1;margin-bottom:0.35rem}.metric-lbl{font-size:0.78rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em}.hero-pictorial-container{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 25px 60px -15px rgba(0,0,0,0.8),0 0 35px rgba(201,164,97,0.18);border:1.5px solid var(--border-gold);background:#0a0f1b;aspect-ratio:16/9}.hero-pictorial-img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;object-position:center center;display:block}.watermark-backdrop{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%) rotate(-4deg);font-family:var(--font-sans);font-size:clamp(3rem,9vw,8rem);font-weight:900;letter-spacing:0.16em;color:rgba(255,255,255,0.022);white-space:nowrap;pointer-events:none;z-index:0;user-select:none;contain:paint}</style>
+  <style>@font-face{font-family:'Newsreader';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/newsreader-600.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-400.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-600.woff2') format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/plus-jakarta-sans-700.woff2') format('woff2')}:root,html[data-theme="dark"]{color-scheme:dark;--bg-dark:#07090e;--bg-alt:#080c14;--bg-navy:#0b111e;--bg-surface:#101828;--bg-elevated:#162035;--bg-card:rgba(16,24,40,0.75);--bg-card-hover:rgba(22,32,53,0.9);--header-bg:rgba(7,9,14,0.84);--drawer-bg:rgba(11,17,30,0.98);--gold-primary:#C9A461;--gold-light:#DFC085;--gold-dark:#9E7D3B;--gold-gradient:linear-gradient(135deg,#ECC880 0%,#C9A461 50%,#9E7D3B 100%);--gold-text-gradient:linear-gradient(135deg,#ECC880 0%,#C9A461 50%,#9E7D3B 100%);--gold-glow:rgba(201,164,97,0.25);--emerald-accent:#10B981;--emerald-glow:rgba(16,185,129,0.2);--border-subtle:rgba(255,255,255,0.08);--border-gold:rgba(201,164,97,0.3);--border-glass:rgba(255,255,255,0.12);--chip-neutral-bg:rgba(255,255,255,0.08);--shadow-card:0 12px 32px -8px rgba(0,0,0,0.5);--text-primary:#F8FAFC;--text-secondary:#94A3B8;--text-muted:#64748B;--font-serif:'Newsreader',Georgia,serif;--font-sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;--container-max:1220px;--container-narrow:860px}html[data-theme="light"]{color-scheme:light;--bg-dark:#F8FAFC;--bg-alt:#EEF2F6;--bg-navy:#E2E8F0;--bg-surface:#FFFFFF;--bg-elevated:#F8FAFC;--bg-card:rgba(255,255,255,0.94);--bg-card-hover:#FFFFFF;--header-bg:rgba(248,250,252,0.90);--drawer-bg:rgba(248,250,252,0.98);--gold-primary:#9A7228;--gold-light:#825C18;--gold-dark:#6B4A10;--gold-gradient:linear-gradient(135deg,#E2BE75 0%,#C69E52 52%,#9E7830 100%);--gold-text-gradient:linear-gradient(135deg,#9A6F21 0%,#7A5614 55%,#0C2340 100%);--gold-glow:rgba(154,114,40,0.18);--emerald-accent:#059669;--emerald-glow:rgba(5,150,105,0.15);--border-subtle:rgba(15,23,42,0.09);--border-gold:rgba(154,114,40,0.34);--border-glass:rgba(15,23,42,0.11);--chip-neutral-bg:rgba(15,23,42,0.06);--shadow-card:0 12px 32px -8px rgba(15,23,42,0.09),0 2px 6px rgba(15,23,42,0.04);--text-primary:#0F172A;--text-secondary:#334155;--text-muted:#64748B}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{font-size:16px;scroll-behavior:smooth;background-color:var(--bg-dark);color:var(--text-primary);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}body{overflow-x:hidden;background:radial-gradient(circle at 15% 15%,rgba(201,164,97,0.08) 0%,transparent 40%),radial-gradient(circle at 85% 65%,rgba(16,185,129,0.05) 0%,transparent 45%),var(--bg-dark)}html[data-theme="light"] body{background:radial-gradient(circle at 15% 15%,rgba(154,114,40,0.06) 0%,transparent 42%),radial-gradient(circle at 85% 65%,rgba(5,150,105,0.04) 0%,transparent 45%),var(--bg-dark)}a{color:inherit;text-decoration:none;transition:color 0.2s ease}img,svg{display:block;max-width:100%}.container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 1.5rem}h1,h2,h3,h4{font-family:var(--font-serif);font-weight:600;line-height:1.2;color:var(--text-primary);letter-spacing:-0.015em}.gold-gradient-text{background:var(--gold-text-gradient);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.65rem;font-family:var(--font-sans);font-weight:600;font-size:0.92rem;padding:0.85rem 1.75rem;border-radius:8px;cursor:pointer;transition:all 0.3s cubic-bezier(0.16,1,0.3,1);border:1px solid transparent;position:relative;overflow:hidden}.btn-gold{background:var(--gold-gradient);color:#0B0E14;box-shadow:0 8px 24px -4px rgba(201,164,97,0.35),inset 0 1px 0 rgba(255,255,255,0.4)}.btn-secondary{background:var(--chip-neutral-bg);color:var(--text-primary);border:1px solid var(--border-subtle);backdrop-filter:blur(8px)}.site-header{position:sticky;top:0;z-index:100;background:var(--header-bg);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border-subtle)}.nav-wrapper{display:flex;justify-content:space-between;align-items:center;padding:1.15rem 1.5rem}.brand-block{display:flex;align-items:center;gap:0.9rem}.brand-logo-svg{width:44px;height:44px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,0.4),0 0 10px rgba(232,160,32,0.25);flex-shrink:0}.brand-info{display:flex;flex-direction:column}.brand-title{font-family:var(--font-sans);font-weight:700;font-size:1.15rem;letter-spacing:-0.01em;color:var(--text-primary);line-height:1.2}.brand-rc{font-size:0.72rem;font-weight:600;color:var(--gold-primary);letter-spacing:0.08em;text-transform:uppercase}.nav-menu{display:none;align-items:center;gap:2rem}@media(min-width:900px){.nav-menu{display:flex}}.nav-link{font-size:0.88rem;font-weight:500;color:var(--text-secondary);position:relative;transition:color 0.2s ease}.nav-link:hover{color:var(--gold-light)}.nav-actions{display:flex;align-items:center;gap:0.75rem}.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:0.45rem;height:40px;padding:0 0.85rem;border-radius:999px;background:var(--chip-neutral-bg);border:1px solid var(--border-subtle);color:var(--text-secondary);font-family:var(--font-sans);font-size:0.78rem;font-weight:600;cursor:pointer;flex-shrink:0}.theme-toggle .sun-icon,.theme-toggle .label-bright{display:inline-block}.theme-toggle .moon-icon,.theme-toggle .label-dark{display:none}html[data-theme="light"] .theme-toggle .sun-icon,html[data-theme="light"] .theme-toggle .label-bright{display:none}html[data-theme="light"] .theme-toggle .moon-icon,html[data-theme="light"] .theme-toggle .label-dark{display:inline-block}@media(max-width:1080px){.theme-toggle{width:40px;padding:0;border-radius:8px}.theme-toggle .label-bright,.theme-toggle .label-dark{display:none!important}}@media(max-width:520px){.nav-actions{gap:0.5rem}.nav-actions .btn-gold{display:none}}.mobile-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;background:var(--chip-neutral-bg);border:1px solid var(--border-subtle);border-radius:8px;color:var(--text-primary);cursor:pointer}@media(min-width:900px){.mobile-toggle{display:none}}.mobile-drawer{position:fixed;top:73px;left:0;right:0;background:var(--drawer-bg);backdrop-filter:blur(20px);border-bottom:1px solid var(--border-subtle);padding:1.5rem;display:none;flex-direction:column;gap:1.25rem;z-index:99}.mobile-drawer.active{display:flex}.hero-section{padding:4.5rem 0 4rem;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}@media(min-width:960px){.hero-grid{grid-template-columns:1.05fr 0.95fr;gap:3rem}}.hero-h1{font-size:clamp(2.3rem,4.8vw,3.8rem);line-height:1.12;margin-bottom:1.35rem}.hero-desc{font-size:1.1rem;color:var(--text-secondary);line-height:1.7;margin-bottom:2.25rem;max-width:620px}.hero-cta-group{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem}.metrics-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;padding-top:1.75rem;border-top:1px solid var(--border-subtle)}.metric-item{display:flex;flex-direction:column}.metric-val{font-family:var(--font-sans);font-weight:800;font-size:1.85rem;color:var(--text-primary);line-height:1;margin-bottom:0.35rem}.metric-lbl{font-size:0.78rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em}.hero-pictorial-container{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 25px 60px -15px rgba(0,0,0,0.8),0 0 35px rgba(201,164,97,0.18);border:1.5px solid var(--border-gold);background:var(--bg-navy);aspect-ratio:16/9}.hero-pictorial-img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;object-position:center center;display:block}.watermark-backdrop{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%) rotate(-4deg);font-family:var(--font-sans);font-size:clamp(3rem,9vw,8rem);font-weight:900;letter-spacing:0.16em;color:rgba(255,255,255,0.022);white-space:nowrap;pointer-events:none;z-index:0;user-select:none;contain:paint}html[data-theme="light"] .watermark-backdrop{color:rgba(15,23,42,0.032)}</style>
 
   <!-- Asynchronous Non-Blocking Production Stylesheet -->
-  <link rel="preload" href="/assets/css/styles.min.css?v=5" as="style" />
-  <link rel="stylesheet" href="/assets/css/styles.min.css?v=5" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="/assets/css/styles.min.css?v=5" /></noscript>
+  <link rel="preload" href="/assets/css/styles.min.css?v=6" as="style" />
+  <link rel="stylesheet" href="/assets/css/styles.min.css?v=6" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="/assets/css/styles.min.css?v=6" /></noscript>
 
   <!-- Schema.org Knowledge Graph Entity: AccountingService & Founder -->
   <script type="application/ld+json">
@@ -132,8 +143,26 @@
         <a href="/contact/" class="nav-link">Office &amp; Contact</a>
       </nav>
 
-      <!-- Right Action (Clean, High-Conversion CTA Only) -->
+      <!-- Right Action (Theme Switcher + High-Conversion CTA) -->
       <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch between dark and bright mode" title="Switch between dark and bright mode">
+          <svg class="sun-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="label-bright">Bright</span>
+          <span class="label-dark">Dark</span>
+        </button>
         <button class="btn btn-gold" data-open-consultation style="padding: 0.65rem 1.35rem; font-size: 0.86rem;">
           Schedule Consultation
         </button>
@@ -352,7 +381,7 @@
 
           <!-- Item 8: Telecommunications Infrastructure -->
           <div class="client-badge-3d">
-            <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: var(--text-primary);">
+            <div style="width: 32px; height: 32px; border-radius: 8px; background: var(--chip-neutral-bg); display: flex; align-items: center; justify-content: center; color: var(--text-primary);">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
             </div>
             <div class="client-badge-meta">
@@ -385,7 +414,7 @@
 
           <!-- Item 11: Cold Chain & Freight Transport -->
           <div class="client-badge-3d">
-            <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: var(--text-primary);">
+            <div style="width: 32px; height: 32px; border-radius: 8px; background: var(--chip-neutral-bg); display: flex; align-items: center; justify-content: center; color: var(--text-primary);">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
             </div>
             <div class="client-badge-meta">
@@ -416,7 +445,7 @@
             </div>
           </div>
           <div class="client-badge-3d">
-            <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: var(--text-primary);">
+            <div style="width: 32px; height: 32px; border-radius: 8px; background: var(--chip-neutral-bg); display: flex; align-items: center; justify-content: center; color: var(--text-primary);">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
             </div>
             <div class="client-badge-meta">
@@ -443,7 +472,7 @@
             </div>
           </div>
           <div class="client-badge-3d">
-            <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: var(--text-primary);">
+            <div style="width: 32px; height: 32px; border-radius: 8px; background: var(--chip-neutral-bg); display: flex; align-items: center; justify-content: center; color: var(--text-primary);">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
             </div>
             <div class="client-badge-meta">
@@ -709,7 +738,7 @@
     </section>
 
     <!-- Interactive 3D Diagnostic & Tax Shield Estimator -->
-    <section class="section-padding" id="diagnostic" style="background: rgba(11, 17, 30, 0.5);">
+    <section class="section-padding" id="diagnostic" style="background: var(--bg-alt);">
       <div class="container">
         <div class="diagnostic-box">
           <div class="diagnostic-grid">
@@ -742,7 +771,7 @@
             </div>
 
             <!-- Dynamic Output Box -->
-            <div id="diagOutput" style="background: rgba(7, 9, 14, 0.85); border: 1px solid var(--border-gold); border-radius: 14px; padding: 2rem; box-shadow: 0 16px 36px rgba(0,0,0,0.5);">
+            <div id="diagOutput" style="background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 14px; padding: 2rem; box-shadow: var(--shadow-card);">
               <h4 style="font-family: var(--font-serif); font-size: 1.35rem; color: var(--gold-light); margin-bottom: 0.6rem;">
                 Statutory Audit Shielding &amp; FIRS/LIRS Defense
               </h4>
@@ -916,7 +945,7 @@
     </section>
 
     <!-- Consultation Section (Clear, Institutional Engagement) -->
-    <section class="section-padding" id="contact" style="background: #080c14; border-top: 1px solid var(--border-subtle);">
+    <section class="section-padding" id="contact" style="background: var(--bg-alt); border-top: 1px solid var(--border-subtle);">
       <div class="container-narrow">
         <div style="text-align: center; margin-bottom: 3rem;">
           <div class="eyebrow">Confidential Inquiries</div>
@@ -1079,6 +1108,6 @@
     </div>
   </div>
 
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/main.js?v=6" defer></script>
 </body>
 </html>

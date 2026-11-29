@@ -35,10 +35,21 @@
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#0C2340" />
 
+  <!-- Anti-Flicker Theme Initialization (Default: Executive Dark Mode) -->
+  <script>
+    (function() {
+      try {
+        var s = localStorage.getItem('oac-theme');
+        var t = (s === 'light' || s === 'dark') ? s : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
   <!-- Critical Performance Preloads -->
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/newsreader-600.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-400.woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/css/styles.min.css?v=5" />
+  <link rel="stylesheet" href="/assets/css/styles.min.css?v=6" />
 
   <!-- Schema.org Knowledge Graph Entity: ContactPage -->
   <script type="application/ld+json">
@@ -113,6 +124,24 @@
 
       <!-- Right Action CTA -->
       <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch between dark and bright mode" title="Switch between dark and bright mode">
+          <svg class="sun-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="label-bright">Bright</span>
+          <span class="label-dark">Dark</span>
+        </button>
         <button class="btn btn-gold" data-open-consultation style="padding: 0.65rem 1.35rem; font-size: 0.86rem;">
           Schedule Consultation
         </button>
@@ -163,7 +192,7 @@
     </section>
 
     <!-- Contact & Consultation Layout -->
-    <section class="section-padding" style="background: #090e18;">
+    <section class="section-padding" style="background: var(--bg-dark);">
       <div class="container">
         <div class="contact-layout-grid">
           
@@ -223,7 +252,7 @@
             </div>
 
             <!-- Response Protocols -->
-            <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1.5rem;">
+            <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1.5rem;">
               <h4 style="font-size: 1rem; color: var(--gold-light); margin-bottom: 0.5rem;">Urgent Audit Notice Protocol</h4>
               <p style="font-size: 0.88rem; line-height: 1.6; color: var(--text-secondary); margin: 0;">
                 Under Nigerian tax law, statutory objection notices to FIRS assessments must be submitted within <strong>30 calendar days</strong>. For pending audit queries or bank restriction orders, please mark your inquiry as &ldquo;Urgent Audit Defense&rdquo; for prioritized partner routing within 2 business hours.
@@ -233,7 +262,7 @@
 
           <!-- Right: Direct Consultation Form -->
           <div>
-            <div class="consultation-card" style="padding: 2.5rem; background: var(--bg-surface); border: 1.5px solid var(--border-gold); border-radius: 16px; box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);">
+            <div class="consultation-card" style="padding: 2.5rem; background: var(--bg-surface); border: 1.5px solid var(--border-gold); border-radius: 16px; box-shadow: var(--shadow-card);">
               <div class="watermark-stamp" style="margin-bottom: 0.5rem;">Direct Partner Booking</div>
               <h3 style="font-size: 1.6rem; color: var(--text-primary); margin-bottom: 0.5rem;">Request Advisory Session</h3>
               <p style="font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 1.75rem;">
@@ -426,7 +455,7 @@
     </div>
   </div>
 
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/main.js?v=6" defer></script>
   <script>
     // Handle standalone page consultation form
     document.addEventListener('DOMContentLoaded', () => {

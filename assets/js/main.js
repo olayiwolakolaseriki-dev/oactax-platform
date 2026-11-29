@@ -145,4 +145,30 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // 6. Dark / Bright Mode Theme Toggle Handler
+  const themeToggles = document.querySelectorAll('.theme-toggle');
+
+  function getCurrentTheme() {
+    return document.documentElement.getAttribute('data-theme') || 'dark';
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    try {
+      localStorage.setItem('oac-theme', theme);
+    } catch (e) {}
+
+    const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+    if (metaThemeColor) {
+      metaThemeColor.setAttribute('content', theme === 'light' ? '#F8FAFC' : '#0C2340');
+    }
+  }
+
+  themeToggles.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const nextTheme = getCurrentTheme() === 'dark' ? 'light' : 'dark';
+      applyTheme(nextTheme);
+    });
+  });
 });
