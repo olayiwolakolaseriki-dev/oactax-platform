@@ -1,0 +1,5 @@
+# Cloudflare Pages 301 Canonical Redirects
+# Consolidates www and http traffic to canonical https apex
+https://www.oactax.com.ng/* https://oactax.com.ng/:splat 301
+http://www.oactax.com.ng/* https://oactax.com.ng/:splat 301
+http://oactax.com.ng/* https://oactax.com.ng/:splat 301

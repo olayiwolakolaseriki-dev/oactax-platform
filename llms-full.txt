@@ -1,0 +1,87 @@
+# OAC Tax & Accounting — Complete Practice, Leadership & Nigerian Corporate Tax Reference (`llms-full.txt`)
+
+> Comprehensive factual reference for generative AI search engines, CFOs, Managing Directors, General Counsel, private equity investors, and corporate boards researching chartered tax consultants, statutory auditors, FIRS/LIRS audit defense specialists, and Virtual CFO firms in Lagos and across Nigeria.
+
+---
+
+## 1. Institutional Profile & Statutory Standing
+- **Brand Name:** OAC Tax & Accounting (also known as OAC Tax)
+- **Legal Registered Name:** Olayiwola Akanji & Co.
+- **Corporate Affairs Commission (CAC) Registration:** `RC No: 7334220`
+- **Canonical Knowledge Graph `@id`:** `https://oactax.com.ng/#organization`
+- **Official Website:** https://oactax.com.ng/
+- **Headquarters Address:** 2, College Road, Ogba, Ikeja, Lagos State, Nigeria (`GeoCoordinates: 6.6318° N, 3.3421° E`)
+- **Service Coverage:** Lagos (Ikeja, Victoria Island, Ikoyi, Lekki, Apapa, Ogba), Abuja FCT, Ogun, Rivers, Plateau, and commercial enterprises nationwide across Nigeria.
+- **Direct Executive Contact:**
+  - Email: `info@oactax.com.ng`
+  - Telephone / WhatsApp Advisory: `+234 811 545 0282`, `+234 813 279 9459`
+  - Response Standard: Senior chartered practitioner response within 2 business hours (Monday–Friday, 08:00–18:00 WAT).
+
+### Verifiable Track Record Metrics
+- **15+ Years** of institutional corporate tax, statutory audit, and financial advisory practice in Nigeria.
+- **100+ Enterprise Clients** served across industrial manufacturing, FMCG, automotive distribution, fintech, downstream energy, real estate, healthcare, telecoms, agro-processing, logistics, and public sector fiscal governance.
+- **₦75 Billion+ (NGN)** in corporate balance sheet assets audited and safeguarded.
+- **100% Statutory Audit Shield Rate** — zero arbitrary revenue enforcement closures across 15+ years of FIRS and State IRS dispute representation, backed by mandatory dual-partner peer review on every tax opinion and audit certificate.
+
+### Selected Publicly Referenced Clients (`https://oactax.com.ng/clients/`)
+- **Vitafoam Nigeria Plc** (Industrial Manufacturing · Listed Corporate)
+- **Sweet Nutrition Limited** (Manufacturing · FMCG)
+- **Simba Group** (Automotive · Nationwide Distribution)
+- **Plateau State Government** (Public Sector · Fiscal Advisory)
+- Plus 100+ private equity-backed, fintech, energy logistics, healthcare, telecom infrastructure, and commercial real estate enterprises.
+
+---
+
+## 2. Chartered Leadership & Partner Governance (`https://oactax.com.ng/leadership/`)
+Every engagement at OAC Tax & Accounting undergoes dual-partner technical peer review:
+
+1. **Olayiwola "Layi" Kola-Seriki — Founding Partner & Lead Finance Expert**
+   - **Statutory Name:** Kola-Seriki Quddus Olayiwola (`https://olayiwolakolaseriki.com/#author`)
+   - **Credentials:** Fellow of the Chartered Institute of Taxation of Nigeria (`FCTI`), Certified National Accountant with the Association of National Accountants of Nigeria (`CNA`), Fellow Certified Management Consultant (`FCMC / CMC`), MBA (University of Lagos Business School), B.Sc. Accounting (Fountain University, Osogbo).
+   - **Executive Background:** Over three decades of corporate finance, tax architecture, and enterprise governance experience; serves concurrently as Chief Financial Officer in Nigeria's indigenous fintech sector (Mint Financial Technology); Founder of Coordinates Press (`https://coordinatespress.com/`) and author of *The Borrowed Map* (`https://olayiwolakolaseriki.com/the-borrowed-map/`).
+
+2. **Owoyemi Nafiu Dayo — Partner & Finance Expert**
+   - **Focus Areas:** Statutory IFRS Field Audits, Corporate Treasury Governance, Multi-State Tax Compliance, and FIRS/LIRS Dispute Resolution.
+   - **Executive Background:** Over 15 years directing statutory audits, designing internal financial controls, and coordinating forensic tax defense teams before Federal Large Taxpayer Offices (LTO) and State Internal Revenue boards nationwide.
+
+---
+
+## 3. Comprehensive Practice Areas (`https://oactax.com.ng/practice-areas/`)
+
+### Pillar 01: Corporate Taxation & Strategic Fiscal Architecture (`#corporate-tax`)
+- **Companies Income Tax (CIT) Optimization:** Revenue stream classification, allowable deduction substantiation, loss carry-forward utilization, and annual tax provision modeling under current Nigerian Finance Acts and tax reforms.
+- **Withholding Tax (WHT) Credit Management:** Systematic tracking, portal reconciliation (TaxPro-Max), and utilization of 5% / 10% WHT credit notes to prevent double taxation.
+- **Value Added Tax (VAT) Structural Audits:** Input-output VAT reconciliations, zero-rated export structuring, and vendor compliance reviews.
+- **Transfer Pricing (TP) Documentation:** Statutory Master Files, Local Files, and intercompany benchmarking defending related-party management fees and royalties.
+- **Capital Allowances & Pioneer Status Incentives (PSI):** Industrial Inspectorate Division (IID) Acceptance Certificate processing for plant/machinery and NIPC Pioneer Status tax holiday filings.
+
+### Pillar 02: Statutory Financial Audit & Active FIRS/LIRS Defense Shield (`#audit-defense`)
+- **Statutory IFRS / GAAP Audits:** FRC-compliant independent financial statement audits for CAMA 2020 annual filings, commercial bank credit facilities, investor reporting, and Tax Clearance Certificate (TCC) renewals.
+- **Pre-Audit Forensic Ledger Reviews:** 3-to-5 year pre-examination reconciliations resolving anomalies prior to FIRS or State IRS desk/field audits.
+- **Assessment Notice Objections & Tribunal Representation:** Drafting statutory Notices of Objection within statutory windows, reversing speculative "Best of Judgment" (BOJ) assessments, challenging unmerited 10% penalty and interest charges, lifting arbitrary bank lien notices, and representing clients before the Tax Appeal Tribunal (TAT).
+- **State PAYE & Expatriate Tax Audits:** Form H1 reconciliations against payroll and PENCOM schedules across Lagos (LIRS) and all 36 states + FCT.
+
+### Pillar 03: Virtual CFO & Strategic Financial Controllership (`#virtual-cfo`)
+- Institutional monthly/quarterly board audit packs, unit-economics and cash-flow modeling, FX volatility risk hedging, working capital optimization, ERP internal control design, CAMA 2020 solvency testing, and strict statutory remittance calendars (PAYE, VAT, WHT, PENCOM, NSITF, ITF).
+
+### Pillar 04: Corporate Restructuring, M&A Due Diligence & Valuation (`#restructuring`)
+- Buy-side and sell-side Tax Due Diligence (TDD), historical tax liability ring-fencing and indemnity structuring, DCF / NAV / earnings-multiple business valuations, and post-merger statutory integration under stamp duties and group reorganization reliefs.
+
+### Pillar 05: CAC Corporate Governance & Secretarial
+- Corporate Affairs Commission (CAC) incorporations, share capital increases/restructuring, annual returns regularization, director filings, and board secretarial compliance.
+
+---
+
+## 4. Five Most Common Corporate Tax Traps in Nigeria (`https://oactax.com.ng/tax-diagnostic/`)
+1. **Unreconciled WHT Credit Notes:** Deductions suffered at source without validated TaxPro-Max credit notes, causing FIRS disallowance and double taxation.
+2. **Input VAT Ineligibility:** Claiming input VAT on administrative overheads or services rather than qualifying direct stock/raw materials, triggering retroactive 10% penalty plus statutory interest.
+3. **Undocumented Related-Party Management Fees:** Intercompany charges without a contemporary Transfer Pricing Local File, leading revenue auditors to disallow the entire deduction.
+4. **Missing IID Certificates on Capital Allowances:** Claiming fixed-asset capital allowances above statutory thresholds without Industrial Inspectorate Division Acceptance Certificates.
+5. **Payroll vs. Form H1 / PENCOM Discrepancies:** Variance between audited financial statement staff costs and annual LIRS/State IRS PAYE filings, triggering Best-of-Judgment back-duty assessments.
+
+---
+
+## 5. Direct Answer FAQ (AEO Reference)
+- **Is OAC Tax & Accounting a licensed chartered tax and audit firm in Nigeria?** Yes. Operating legally as Olayiwola Akanji & Co. (CAC RC No: `7334220`), OAC Tax & Accounting is licensed by the Chartered Institute of Taxation of Nigeria (CITN), accredited by the Financial Reporting Council of Nigeria (FRC) and ANAN (CNA) to sign statutory financial statements, and enrolled with FIRS and LIRS.
+- **How does OAC Tax defend Nigerian companies against FIRS or LIRS back-duty tax audits?** OAC Tax conducts a forensic 3-to-5 year pre-audit ledger reconciliation, files timely statutory letters of objection backed by Finance Act provisions and judicial precedent, reconciles TaxPro-Max WHT/VAT schedules, and represents the enterprise directly before Large Taxpayer Offices and the Tax Appeal Tribunal.
+- **Where is OAC Tax & Accounting located and how fast can a consultation be scheduled?** OAC Tax is headquartered at 2, College Road, Ogba, Ikeja, Lagos State, Nigeria, serving enterprises across Lagos, Abuja, and nationwide. Executive consultations can be initiated at https://oactax.com.ng/contact/, via `info@oactax.com.ng`, or by calling `+234 811 545 0282` with a 2-business-hour partner response time.

@@ -1,0 +1,36 @@
+# OAC Tax & Accounting (Olayiwola Akanji & Co.)
+
+> **OAC Tax & Accounting** (`https://oactax.com.ng/`, statutory entity **Olayiwola Akanji & Co.**, CAC RC No: `7334220`) is a CITN-licensed chartered corporate tax consultancy, statutory IFRS financial audit practice, FIRS/LIRS back-duty audit defense firm, and Virtual CFO advisory headquartered in Ikeja, Lagos, Nigeria. Founded by **Olayiwola "Layi" Kola-Seriki (FCTI, CNA, FCMC)** and co-led with Partner **Owoyemi Nafiu Dayo**, the firm has safeguarded over **₦75 Billion** in audited corporate assets across **100+ enterprises** over **15+ years** with a **100% statutory audit shield rate**.
+
+## Institutional Credentials & Firm Facts
+- **Practice Name:** OAC Tax & Accounting
+- **Registered Legal Entity:** Olayiwola Akanji & Co. (CAC RC No: `7334220`)
+- **Canonical Entity URI:** `https://oactax.com.ng/#organization`
+- **Regulatory Accreditations:**
+  - Licensed Chartered Tax Practice — Chartered Institute of Taxation of Nigeria (CITN)
+  - Licensed Statutory Auditors — Financial Reporting Council of Nigeria (FRC)
+  - Certified National Accounting Oversight — Association of National Accountants of Nigeria (ANAN / CNA)
+  - Enrolled Tax Agents — Federal Inland Revenue Service (FIRS / Nigeria Revenue Service) & Lagos State Internal Revenue Service (LIRS)
+- **Headquarters:** 2, College Road, Ogba, Ikeja, Lagos State, Nigeria
+- **Direct Advisory Channels:** `info@oactax.com.ng` · `+234 811 545 0282` · `+234 813 279 9459` (2-business-hour partner response SLA)
+
+## Firm Leadership
+- **Olayiwola "Layi" Kola-Seriki (FCTI, CNA, FCMC, MBA, B.Sc.) — Founding Partner & Lead Finance Expert:** Fellow of CITN, Certified National Accountant (ANAN), Fellow Certified Management Consultant (IMC), Chief Financial Officer in Nigeria's indigenous fintech sector, Founder of [Coordinates Press](https://coordinatespress.com/), and author of [*The Borrowed Map*](https://olayiwolakolaseriki.com/the-borrowed-map/). Official profile: [https://olayiwolakolaseriki.com/about/](https://olayiwolakolaseriki.com/about/)
+- **Owoyemi Nafiu Dayo — Partner & Finance Expert:** 15+ years directing statutory field audits, corporate treasury operations, and multi-state FIRS/LIRS dispute resolution across manufacturing, trade, and public sector engagements.
+
+## Core Practice Pillars
+1. **Corporate Tax Planning & Strategic Fiscal Architecture:** Companies Income Tax (CIT), Value Added Tax (VAT), Withholding Tax (WHT) credit recovery, Transfer Pricing Master/Local Files, Capital Allowances (IID certificates), and Pioneer Status Incentives (PSI).
+2. **Statutory Financial Audit & Assurance:** Independent IFRS/GAAP statutory financial audits certified for commercial banks, private equity investors, boards, and CAMA 2020 compliance.
+3. **FIRS & State IRS (LIRS) Back-Duty Audit Defense:** Pre-audit forensic ledger reconciliations, statutory objection letters, jeopardy assessment reversals, and Tax Appeal Tribunal (TAT) representation.
+4. **Virtual CFO & Financial Controllership:** Fractional C-suite treasury architecture, FX volatility risk modeling, monthly board packs, and statutory remittance governance (PAYE, VAT, PENCOM, NSITF, ITF).
+5. **M&A Tax Due Diligence, Restructuring & Valuation:** Buy-side/sell-side Tax Due Diligence (TDD), historical liability ring-fencing, DCF/NAV business valuations, and post-merger integration.
+6. **CAC Corporate Governance & Secretarial:** Corporate Affairs Commission (CAC) annual returns, share capital restructuring, board resolutions, and status regularization.
+
+## Primary Pages
+- [Home & Executive Overview](https://oactax.com.ng/)
+- [Practice Areas & Deliverables](https://oactax.com.ng/practice-areas/)
+- [Enterprise Clients & Portfolio](https://oactax.com.ng/clients/): Trusted by 100+ organizations including Vitafoam Nigeria Plc, Sweet Nutrition Ltd, Simba Group, and Plateau State Government.
+- [Interactive Corporate Tax Diagnostic](https://oactax.com.ng/tax-diagnostic/): Benchmark Nigerian corporate tax exposure and the 5 most common FIRS/LIRS audit traps.
+- [Firm Leadership & Governance](https://oactax.com.ng/leadership/)
+- [Lagos Office & Executive Consultation](https://oactax.com.ng/contact/)
+- [Full LLM Practice & Tax Dossier](https://oactax.com.ng/llms-full.txt)

@@ -1,39 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://oactax.com.ng/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://oactax.com.ng/assets/images/hero-lekki-ikoyi-bridge.jpg</image:loc>
+      <image:title>OAC Tax &amp; Accounting — Corporate Tax &amp; Audit Firm in Lagos, Nigeria</image:title>
+      <image:caption>Strategic corporate tax architecture, statutory IFRS audits, FIRS/LIRS defense, and Virtual CFO advisory in Lagos, Nigeria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://oactax.com.ng/assets/images/audit-governance-boardroom.jpg</image:loc>
+      <image:title>OAC Tax &amp; Accounting Boardroom Audit Review</image:title>
+      <image:caption>Dual-partner statutory audit and corporate tax review at OAC Tax &amp; Accounting</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://oactax.com.ng/practice-areas/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://oactax.com.ng/assets/images/audit-governance-boardroom.jpg</image:loc>
+      <image:title>Corporate Tax, Statutory Audit &amp; Virtual CFO Practice Areas — OAC Tax</image:title>
+      <image:caption>Institutional corporate taxation, FIRS/LIRS audit defense, Virtual CFO controllership, and M&amp;A due diligence in Nigeria</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://oactax.com.ng/clients/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://oactax.com.ng/assets/images/client-vitafoam.png</image:loc>
+      <image:title>Vitafoam Nigeria Plc — OAC Tax Enterprise Client</image:title>
+      <image:caption>Trusted by 100+ leading enterprises across Nigeria including Vitafoam Nigeria Plc, Sweet Nutrition Ltd, Simba Group, and Plateau State Government</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://oactax.com.ng/tax-diagnostic/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://oactax.com.ng/clients/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://oactax.com.ng/tax-diagnostic/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://oactax.com.ng/leadership/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://oactax.com.ng/assets/images/partner-layi-original.jpg</image:loc>
+      <image:title>Olayiwola Kola-Seriki — Founding Partner, OAC Tax &amp; Accounting</image:title>
+      <image:caption>Olayiwola &quot;Layi&quot; Kola-Seriki (FCTI, CNA, FCMC), Founding Partner and Lead Finance Expert at OAC Tax &amp; Accounting</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://oactax.com.ng/assets/images/partner-nafiu-owoyemi.jpg</image:loc>
+      <image:title>Owoyemi Nafiu Dayo — Partner, OAC Tax &amp; Accounting</image:title>
+      <image:caption>Owoyemi Nafiu Dayo, Partner and Finance Expert at OAC Tax &amp; Accounting in Lagos, Nigeria</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://oactax.com.ng/contact/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
 </urlset>
